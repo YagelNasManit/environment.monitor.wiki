@@ -37,8 +37,6 @@ java  -jar  {path_to_monitor_executable_war}/environment.monitor.ui-1.0-SNAPSHOT
 
 More info on jetty console plugin & it`s API: [Jetty Console](https://github.com/eirbjo/jetty-console)
 
-### 5. That`s it.
+### 5. That`s it, environment monitor is up and running.
 
 
-## Deploying environment monitor into servlet container
-//TBD
