@@ -19,7 +19,7 @@ java -Dplugin.jar.location="{path_to_plugin_jar}/{plugin_jar_name}.jar" -jar  {p
 
 As the result simple UI with be opened with options to select server port, start and stop server. 
 
-[[/images/jetty_console_plugin_view.png|Jetty Console View]]
+[[/images/jetty_console_plugin_view.png|width =300]]
 
 If you would not like to have many windows opened, --headless option can be used. 
 
