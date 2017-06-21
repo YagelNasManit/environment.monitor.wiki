@@ -14,7 +14,8 @@ To run environment monitor as standalone application please follow next steps:
  ```
 3. Run war as common java application using:  
 ```
-java -Dplugin.jar.location="{path_to_plugin_jar}/{plugin_jar_name}.jar" -jar  {path_to_monitor_executable_war}/environment.monitor.ui-1.0-SNAPSHOT-jetty-console.war
+java -Dplugin.jar.location="{path_to_plugin_jar}/{plugin_jar_name}.jar" 
+-jar  {path_to_monitor_executable_war}/environment.monitor.ui-1.0-SNAPSHOT-jetty-console.war
 ```
 
 As the result simple UI with be opened with options to select server port, start and stop server. 
@@ -24,7 +25,8 @@ As the result simple UI with be opened with options to select server port, start
 If you would not like to have many windows opened, --headless option can be used. 
 
 ```
-java -Dplugin.jar.location="{path_to_plugin_jar}/{plugin_jar_name}.jar" -jar  {path_to_monitor_executable_war}/environment.monitor.ui-1.0-SNAPSHOT-jetty-console.war --headless
+java -Dplugin.jar.location="{path_to_plugin_jar}/{plugin_jar_name}.jar" 
+-jar  {path_to_monitor_executable_war}/environment.monitor.ui-1.0-SNAPSHOT-jetty-console.war --headless
 ```
 
 List of all available options can be extracted with: --help command.
