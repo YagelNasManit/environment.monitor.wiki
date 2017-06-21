@@ -1,4 +1,4 @@
-#Running environment monitor as standalone application
+# Running environment monitor as standalone application
 
 Environment monitor can be run as standalone application (uber war, with no need to install and manage servlet containers). 
 For this purpose [Jetty Console Plugin](https://github.com/eirbjo/jetty-console) is used. 
@@ -40,6 +40,6 @@ More info on jetty console plugin & it`s API: [Jetty Console](https://github.com
 5. That`s it.
 
 
-#Deploying environment monitor into servlet container
+# Deploying environment monitor into servlet container
 
 //TBD
