@@ -7,9 +7,12 @@
 On very basic level environment monitor consists of 3 main components: 
 
 * ### Environment Monitor WAR 
-Environment Monitor WAR is the monitor "core". It provides basic functions of environment monitor like: scheduled job pool for contiguous environment state tracking, results persistence etc., along with UI & RESTful web services for representation and tracking of environment health over time.
-Environment Monitor WAR relies on Status check jar logic that is responsible for definition of resources to be checked and state evaluation logic.
+Environment Monitor WAR is the "core" of environment monitor. 
+It provides root functions like: scheduled jobs pool for contiguous environment state tracking, results persistence  logic, WEB UI and RESTful web services for representation and tracking of environment health over time.  
+Environment Monitor WAR relies on Status check JAR, where logic responsible for definition of resources & status checks should be defined.
 * ### Status check JAR 
-can be considered as a "plugin" that each monitor consumer should implement in order to provide environment monitor with resources & logic for evaluation of their state. 
+Status check JAR can be considered as a "plugin" that each monitor consumer should implement in order to provide environment monitor with resources & logic for evaluation of their state.
+ Status check plugin enables monitor to be customizable for any project needs including resource types, count, etc.  
 * ### Database 
-historical storage of resources evaluation results over time.
+Storage that Monitor WAR uses for persistence of resource checks results over time. 
+
