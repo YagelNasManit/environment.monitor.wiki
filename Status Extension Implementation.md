@@ -1,0 +1,1 @@
+# Implementation of environment monitor status extension
