@@ -65,18 +65,7 @@ ResourceStatus, MonitorStatusCollector MonitorStatusCollectorLoader.
 - *MonitorStatusCollectorLoader* is basically a factory responsible for manufacturing of correct MonitorStatusCollector for particular environment.
 
 
-MonitorStatusCollectorLoader:
-
-```java
-public interface MonitorStatusCollectorLoader {
-  MonitorStatusCollector loadCollector(EnvironmentConfig config);
-}
-```
-
-*MonitorStatusCollectorLoader* contains single method -  *loadCollector* that uses EnvironmentConfiguration (description of environment to be checked) to create proper MonitorStatusCollector.
-*loadCollector* method is called for each environment defined in configuration file (which will be discussed further).
-EnvironmentConfig is passed by monitor server itself. 
-
+Main abstractions that should be implemented in status extension jar are *MonitorStatusCollector* and *MonitorStatusCollectorLoader*.
 
 MonitorStatusCollector:
 ```java
@@ -85,14 +74,29 @@ public interface MonitorStatusCollector {
 }
 ``` 
 
-*MonitorStatusCollector* also contains single method, that returns collection of resource status checks results. 
+*MonitorStatusCollector*  contains single method, that returns collection of resource status checks results. 
 *updateStatus* called on regular basis to acknowledge latest resources statuses.
- 
+
+MonitorStatusCollectorLoader:
+
+```java
+public interface MonitorStatusCollectorLoader {
+  MonitorStatusCollector loadCollector(EnvironmentConfig config);
+}
+```
+
+*MonitorStatusCollectorLoader* also contains single method -  *loadCollector* that uses EnvironmentConfiguration (description of environment to be checked) to create proper MonitorStatusCollector.
+*loadCollector* method is called for each environment defined in configuration file (which will be discussed further).
+EnvironmentConfig is passed by monitor server itself. 
+
+
+
+There are no particular requirement regarding where MonitorStatusCollectorLoader with corresponding MonitorStatusCollector (or multiple collectors) should be stored.
+environment.monitor will lookup them in classpath.
  
 ### 4. Define EnvMonitor.xml 
 
 environment.monitor is configured via file named EnMonitor.xml, that should be stored in root resources folder of status extension jar (i.e. *src/main/resources*).
-
 
 General structure of EnMonitor.xml represented below:
 
