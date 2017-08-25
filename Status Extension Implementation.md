@@ -6,8 +6,8 @@ environment.monitor promotes another philosophy, and implies doing stuff in fami
 Therefore status collector extension is implemented in a form of regular JAR file.
 
 
-###1. Create project using any IDE of your choice. 
-###2. Add Environment Monitor Maven Repository and include plugins dependency.
+### 1. Create project using any IDE of your choice. 
+### 2. Add Environment Monitor Maven Repository and include plugins dependency.
 
 Maven configuration:
 
@@ -34,7 +34,7 @@ repositories {
 }
 ```
 
-###3. Implement status check mechanism
+### 3. Implement status check mechanism
 
 environment.monitor provides simple interface to pull in, and structure status checks performed for each environment.
 Signature is represented below:
@@ -59,7 +59,7 @@ public interface MonitorStatusCollector {
 
 As we can see it also contains single method, that returns collection of resource status checks. This method will be called on regular basis to acknowledge latest resources statuses. 
 
-###4. Define EnvMonitor.xml 
+### 4. Define EnvMonitor.xml 
 
 environment.monitor configuration is stored in file named EnMonitor.xml, that should be stored in root resources folder of status extension jar.
 
@@ -97,4 +97,4 @@ General structure of EnMonitor.xml represented below:
 
 
 
-###5. Build Jar file.
+### 5. Build Jar file.
