@@ -24,6 +24,14 @@ Maven configuration:
     </repositories>
 ```
 
+```xml
+ <dependency>
+       <groupId>org.yagel</groupId>
+       <artifactId>environment.monitor.plugins</artifactId>
+       <version>${env.monitor.version}</version>
+ </dependency>
+```
+
 Gradle configuration:
 
 ```groovy
@@ -32,6 +40,10 @@ repositories {
         url "https://raw.github.com/YagelNasManit/environment.monitor/mvn-repo"
     }
 }
+```
+
+```groovy
+compile group: 'org.yagel', name: 'environment.monitor.plugins', version: '${env.monitor.version}'
 ```
 
 ### 3. Implement status check mechanism
