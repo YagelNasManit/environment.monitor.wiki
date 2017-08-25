@@ -14,7 +14,7 @@ To start implementation of status extension you need to create java project eith
 
 environment.monitor provides base classes skeleton for status extension. To make them available in your project include environmen.monitor maven repo and dependencies.  
 
-Maven configuration:
+#### Maven configuration:
 
 ```xml
     <repositories>
@@ -38,7 +38,7 @@ Maven configuration:
     
 ```
 
-Gradle configuration:
+#### Gradle configuration:
 
 ```groovy
 repositories {
@@ -67,7 +67,7 @@ ResourceStatus, MonitorStatusCollector MonitorStatusCollectorLoader.
 
 Main abstractions that should be implemented in status extension jar are *MonitorStatusCollector* and *MonitorStatusCollectorLoader*.
 
-MonitorStatusCollector:
+#### MonitorStatusCollector:
 ```java
 public interface MonitorStatusCollector {
   Set<ResourceStatus> updateStatus();
@@ -77,7 +77,7 @@ public interface MonitorStatusCollector {
 *MonitorStatusCollector*  contains single method, that returns collection of resource status checks results. 
 *updateStatus* called on regular basis to acknowledge latest resources statuses.
 
-MonitorStatusCollectorLoader:
+#### MonitorStatusCollectorLoader:
 
 ```java
 public interface MonitorStatusCollectorLoader {
