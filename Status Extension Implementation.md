@@ -5,8 +5,11 @@ environment.monitor promotes another philosophy, and implies doing stuff in fami
  
 Therefore status collector extension is implemented in a form of regular JAR file.
 
-
+Example of status check extension can be found here: 
+[environment.monitor test extension](https://github.com/YagelNasManit/environment.monitor.test.extension/tree/master/src/main/java/org/yagel/environment/monitor/test/plugin/status/provider)
 ### 1. Create project 
+
+
 
 To start implementation of status extension you need to create java project either using Maven, Gradle or any other build suitable tool.
 
@@ -57,15 +60,13 @@ dependencies{
 
 ### 3. Implement status check mechanism
 
-To implement status check mechanism you need to understand only several abstractions environment.monitor provides: 
-ResourceStatus, MonitorStatusCollector MonitorStatusCollectorLoader.
+To implement status check mechanism you need to implement only several abstractions environment.monitor requires: 
+ MonitorStatusCollector and MonitorStatusCollectorLoader.
 
-- *ResourceStatus* represent result of particular check of particular resource of particular environment.
 - *MonitorStatusCollector* responsible for execution of status checks for particular environment and passing results to environment.monitor.
 - *MonitorStatusCollectorLoader* is basically a factory responsible for manufacturing of correct MonitorStatusCollector for particular environment.
 
 
-Main abstractions that should be implemented in status extension jar are *MonitorStatusCollector* and *MonitorStatusCollectorLoader*.
 
 #### MonitorStatusCollector:
 ```java
@@ -74,8 +75,8 @@ public interface MonitorStatusCollector {
 }
 ``` 
 
-*MonitorStatusCollector*  contains single method, that returns collection of resource status checks results. 
-*updateStatus* called on regular basis to acknowledge latest resources statuses.
+*MonitorStatusCollector*  contains single method, that performs checks and returns collection of results. 
+*updateStatus* is called by monitor server on regular basis to acknowledge latest resources statuses.
 
 #### MonitorStatusCollectorLoader:
 
@@ -88,7 +89,7 @@ public interface MonitorStatusCollectorLoader {
 *MonitorStatusCollectorLoader* also contains single method -  *loadCollector* that uses EnvironmentConfiguration (description of environment to be checked) to create proper MonitorStatusCollector.
 *loadCollector* method is called for each environment defined in configuration file (which will be discussed further).
 EnvironmentConfig is passed by monitor server itself. 
-
+Monitor server uses *loadCollector* during initialization.
 
 
 There are no particular requirement regarding where MonitorStatusCollectorLoader with corresponding MonitorStatusCollector (or multiple collectors) should be stored.
@@ -128,7 +129,5 @@ General structure of EnMonitor.xml represented below:
     ...
 </monitorConfig>
 ```
-
-
 
 ### 5. Build Jar file.
