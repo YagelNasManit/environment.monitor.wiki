@@ -10,8 +10,8 @@
 
 ### environment status
 
-| Endpoint  | Query params |Description |
-| ------------- | ------------- |
+| Endpoint  | Query params | Description |
+| ------------- | ------------- | ------------- |
 | GET /environment/status/current  | | Returns last updated status for all active environments  |
 | GET /environment/status/current/{environmentName}  | | Returns last updated status for particular environment  |
 | GET /environment/status/aggregated/{environmentName} | resources - comma separated list of resource id`s to aggregate data , startDate,endDate  | Returns aggregated status for particular environment  |
@@ -22,5 +22,5 @@ each environment status endpoint
 ### resource status
 
 | Endpoint | Query Params | Description |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | GET /resource/status/{environmentName}/{resourceId} |startDate,endDate | Returns resource status list for particular environment for particular time frame  |
