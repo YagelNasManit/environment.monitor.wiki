@@ -14,7 +14,7 @@
 | ------------- | ------------- | ------------- |
 | GET `/environment/status/current`  | | Returns last updated status for all active environments  |
 | GET `/environment/status/current/{environmentName}`  | | Returns last updated status for particular environment  |
-| GET `/environment/status/aggregated/{environmentName}` | `resources` - comma separated list of resource id`s to aggregate data , `startDate` - ISO formatted aggregation timeframe start ,`endDate` - ISO formatted aggregation timeframe end | Returns aggregated status for particular environment  |
+| GET `/environment/status/aggregated/{environmentName}` | `resources` - comma separated list of resource id's to aggregate data , `startDate` - ISO formatted aggregation timeframe start ,`endDate` - ISO formatted aggregation timeframe end | Returns aggregated status for particular environment  |
 
 
 
