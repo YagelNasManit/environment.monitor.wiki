@@ -6,7 +6,7 @@ environment.monitor promotes another philosophy, and implies doing stuff in fami
 Therefore status collector extension is implemented in a form of regular JAR file.
 
 Example of status check extension can be found here: 
-[environment.monitor test extension](https://github.com/YagelNasManit/environment.monitor.test.extension/tree/master/src/main/java/org/yagel/environment/monitor/test/plugin/status/provider)
+[environment.monitor test extension](https://github.com/YagelNasManit/environment.monitor.test.extension)
 ### 1. Create project 
 
 
