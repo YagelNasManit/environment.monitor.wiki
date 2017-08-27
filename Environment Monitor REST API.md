@@ -4,7 +4,7 @@
 ### monitor configuration
 
 | Endpoint  | Query params | Description | Example |
-| ------------- | ------------- |------------- |
+| ------------- | ------------- |------------- | ------------- |
 | GET `/config/environments`  | | Returns current active environments configuration  | http://{hostname}/config/environments |
 
 
