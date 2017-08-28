@@ -95,8 +95,8 @@ Resulting list of environment checks summarized by resource and status.
 | ------------- | ------------- | --------------| ------------- |
 |environmentName|String         |mandatory      |environmentName as defined in EnvMonitor.xml|
 |resources      |String         |optional       |comma separated list of resource id's to aggregate data defined in EnvMonitor.xml|
-|startDate      |String         |mandatory      |ISO formatted aggregation timeframe start|
-|endDate        |String         |mandatory      |ISO formatted aggregation timeframe end|
+|startDate      |ISO Date       |mandatory      |ISO formatted aggregation timeframe start|
+|endDate        |ISO Date       |mandatory      |ISO formatted aggregation timeframe end|
 
 ### Example
 GET ```http://{hostname}/environment/status/aggregated/dev?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:56:03.834Z```
@@ -127,8 +127,8 @@ Returns list of resource check results for particular period.
 | Name          | Type          | Obligation    | Details       |
 | ------------- | ------------- | --------------| ------------- |
 |resource       |String         |optional       |resource id  as defined in EnvMonitor.xml|
-|startDate      |String         |mandatory      |ISO formatted aggregation timeframe start|
-|endDate        |String         |mandatory      |ISO formatted aggregation timeframe end|
+|startDate      |ISO Date       |mandatory      |ISO formatted aggregation timeframe start|
+|endDate        |ISO Date       |mandatory      |ISO formatted aggregation timeframe end|
 
 ### Example
 GET ```http://{hostname}/resource/status/dev/resource1?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:58:23.084Z```
