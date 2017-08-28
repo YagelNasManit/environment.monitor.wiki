@@ -34,9 +34,7 @@ Returns list of current active environments along with resources checked for eac
 GET `http://{hostname}/config/environments`
 
 
-
-
-### 2. Current environment status
+## 2. Current environment status
 
 
 ### Description
@@ -56,7 +54,7 @@ Returns list of current active environments along with resources checked for eac
 
 ### Available parameters
 
-| Name  | Type | Obligation | Details |
+| Name          | Type          | Obligation   | Details       |
 | ------------- | ------------- |------------- | ------------- |
 |environmentName|String|optional|environmentName as defined in EnvMonitor.xml|
 
@@ -69,25 +67,58 @@ GET `http://{hostname}/environment/status/current/{environmentName}`
 ## 3. Aggregated environment status
 
 
+### Description
+
+Service returns results of environment checks summarized by resource and status. 
+
+### Request
+
+Supported operations: `GET`
+
+### Headers
+Accept: application/json
+
+### Response
+
+Resulting list of environment checks summarized by resource and status.
+
+### Available parameters
+
+| Name          | Type          | Obligation    | Details       |
+| ------------- | ------------- | --------------| ------------- |
+|environmentName|String         |mandatory      |environmentName as defined in EnvMonitor.xml|
+|resources      |String         |optional       |comma separated list of resource id's to aggregate data defined in EnvMonitor.xml|
+|startDate      |String         |mandatory      |ISO formatted aggregation timeframe start|
+|endDate        |String         |mandatory      |ISO formatted aggregation timeframe end|
+
+### Example
+GET `http://{hostname}/environment/status/aggregated/dev?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:56:03.834Z`
 
 
+## 4. Resource status over time
 
+### Description
 
-### environment status
+Service returns resource check results for particular period
 
-| Endpoint  | Query params | Description | Example |
-| ------------- | ------------- | ------------- | ------------- |
-| GET `/environment/status/current`  | | Returns last updated status for all active environments  | http://{hostname}/environment/status/current |
-| GET `/environment/status/current/{environmentName}`  | | Returns last updated status for particular environment  |http://{hostname}/status/current/dev |
-| GET `/environment/status/aggregated/{environmentName}` | `resources` - comma separated list of resource id's to aggregate data , `startDate` - ISO formatted aggregation timeframe start ,`endDate` - ISO formatted aggregation timeframe end | Returns aggregated status for particular environment  | http://{hostname}/environment/status/aggregated/dev?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:56:03.834Z |
+### Request
 
+Supported operations: `GET`
 
+### Headers
+Accept: application/json
 
+### Response
 
-each environment status endpoint
+Returns list of resource check results for particular period.
 
-### resource status
+### Available parameters
 
-| Endpoint | Query Params | Description | Example |
-| ------------- | ------------- | ------------- | ------------- |
-| GET `/resource/status/{environmentName}/{resourceId}` | `startDate` - ISO formatted  timeframe start ,`endDate` - ISO formatted  timeframe end  | Returns resource status list for particular environment for particular time frame  | http://{hostname}/resource/status/dev/resource1?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:58:23.084Z|
+| Name          | Type          | Obligation    | Details       |
+| ------------- | ------------- | --------------| ------------- |
+|resource       |String         |optional       |resource id  as defined in EnvMonitor.xml|
+|startDate      |String         |mandatory      |ISO formatted aggregation timeframe start|
+|endDate        |String         |mandatory      |ISO formatted aggregation timeframe end|
+
+### Example
+GET `http://{hostname}/resource/status/dev/resource1?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:58:23.084Z`
