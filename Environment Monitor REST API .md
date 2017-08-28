@@ -26,7 +26,7 @@ Returns list of current active environments along with resources checked for eac
 ### Example
 GET ```http://{hostname}/config/environments```
 
----------------------------------------------------------------
+
 
 ## 2. Current environment status
 
@@ -54,7 +54,7 @@ GET ```http://{hostname}/environment/status/current```
 
 GET ```http://{hostname}/environment/status/current/{environmentName}```
 
----------------------------------------------------------------
+
 
 ## 3. Aggregated environment status
 
@@ -83,7 +83,7 @@ Resulting list of environment checks summarized by resource and status.
 ### Example
 GET ```http://{hostname}/environment/status/aggregated/dev?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:56:03.834Z```
 
----------------------------------------------------------------
+
 
 ## 4. Resource status over time
 
@@ -112,4 +112,3 @@ Returns list of resource check results for particular period.
 GET ```http://{hostname}/resource/status/dev/resource1?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:58:23.084Z```
 
 
----------------------------------------------------------------
