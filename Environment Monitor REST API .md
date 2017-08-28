@@ -15,8 +15,8 @@ Service enables monitor users to retrieve information regarding active environme
 
 ### Request
 
-URI: `/config/environments`
-Supported operations: `GET`
+URI: ```/config/environments```
+Supported operations: ```GET```
 
 ### Headers
 Accept: application/json
@@ -32,7 +32,7 @@ Returns list of current active environments along with resources checked for eac
 
 
 ### Example
-GET `http://{hostname}/config/environments`
+GET ```http://{hostname}/config/environments```
 
 
 
@@ -44,9 +44,8 @@ Service returns results of latest environment checks for all active environments
 
 ### Request
 
-URI: `/environment/status/current`
-
-Supported operations: `GET`
+URI: ```/environment/status/current```
+Supported operations: ```GET```
 
 ### Headers
 Accept: application/json
@@ -63,9 +62,8 @@ Returns list of current active environments along with resources checked for eac
 
 
 ### Example
-GET `http://{hostname}/environment/status/current`
-
-GET `http://{hostname}/environment/status/current/{environmentName}`
+GET ```http://{hostname}/environment/status/current```
+GET ```http://{hostname}/environment/status/current/{environmentName}```
 
 
 
@@ -77,9 +75,8 @@ Service returns results of environment checks summarized by resource and status.
 
 ### Request
 
-URI: `/environment/status/aggregated`
-
-Supported operations: `GET`
+URI: ```/environment/status/aggregated```
+Supported operations: ```GET```
 
 ### Headers
 Accept: application/json
@@ -98,7 +95,7 @@ Resulting list of environment checks summarized by resource and status.
 |endDate        |String         |mandatory      |ISO formatted aggregation timeframe end|
 
 ### Example
-GET `http://{hostname}/environment/status/aggregated/dev?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:56:03.834Z`
+GET ```http://{hostname}/environment/status/aggregated/dev?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:56:03.834Z```
 
 
 
@@ -110,9 +107,9 @@ Service returns resource check results for particular period
 
 ### Request
 
-URI: `/resource/status`
+URI: ```/resource/status```
 
-Supported operations: `GET`
+Supported operations: ```GET```
 
 ### Headers
 Accept: application/json
@@ -130,4 +127,4 @@ Returns list of resource check results for particular period.
 |endDate        |String         |mandatory      |ISO formatted aggregation timeframe end|
 
 ### Example
-GET `http://{hostname}/resource/status/dev/resource1?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:58:23.084Z`
+GET ```http://{hostname}/resource/status/dev/resource1?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:58:23.084Z```
