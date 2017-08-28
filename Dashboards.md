@@ -1,4 +1,9 @@
-1) Current environment status dashboard
+## Current environment status dashboard
+
+| Mobile  | Tablet | Desktop            |
+| ------------- | ------------- |-------------|
+| ![CURRENT STATUS DASHBOARD](/imgages/2.0.0/phone/current_env_status_dashboard.png) | ![CURRENT STATUS DASHBOARD](/imgages/2.0.0/tablet/current_env_status_dashboard.png)  |![CURRENT STATUS DASHBOARD](/imgages/2.0.0/current_env_status_dashboard.png)|
+
 
 [[/images/current_env_status_dashboard.png|CURRENT STATUS DASHBOARD]]
 
