@@ -1,24 +1,24 @@
 # Implementation of environment monitor status extension
 
+## Before we begin
+
 Existing environment tracking tools provide various approaches for definition of resources to be evaluated and evaluation process itself starting from web interfaces finishing with tool specific DSL.   
 environment.monitor promotes another philosophy, and implies doing stuff in familiar manner for technical people.
  
 Therefore status collector extension is implemented in a form of regular JAR file.
 
-Example of status check extension can be found here: 
+Exemplar status check extension can be found here: 
 [environment.monitor test extension](https://github.com/YagelNasManit/environment.monitor.test.extension)
-### 1. Create project 
 
 
-
+## 1. Create project 
 To start implementation of status extension you need to create java project either using Maven, Gradle or any other build suitable tool.
 
-### 2. Add Environment Monitor Maven Repository and include plugins dependency.
 
+## 2. Add Environment Monitor Maven Repository and include plugins dependency.
 environment.monitor provides base classes skeleton for status extension. To make them available in your project include environmen.monitor maven repo and dependencies.  
 
 #### Maven configuration:
-
 ```xml
     <repositories>
         <repository>
@@ -42,7 +42,6 @@ environment.monitor provides base classes skeleton for status extension. To make
 ```
 
 #### Gradle configuration:
-
 ```groovy
 repositories {
     maven {
@@ -58,15 +57,13 @@ dependencies{
 
 ```
 
-### 3. Implement status check mechanism
 
+## 3. Implement status check mechanism
 To implement status check mechanism you need to implement only several abstractions environment.monitor requires: 
  MonitorStatusCollector and MonitorStatusCollectorLoader.
 
 - *MonitorStatusCollector* responsible for execution of status checks for particular environment and passing results to environment.monitor.
 - *MonitorStatusCollectorLoader* is basically a factory responsible for manufacturing of correct MonitorStatusCollector for particular environment.
-
-
 
 #### MonitorStatusCollector:
 ```java
@@ -79,7 +76,6 @@ public interface MonitorStatusCollector {
 *updateStatus* is called by monitor server on regular basis to acknowledge latest resources statuses.
 
 #### MonitorStatusCollectorLoader:
-
 ```java
 public interface MonitorStatusCollectorLoader {
   MonitorStatusCollector loadCollector(EnvironmentConfig config);
@@ -91,12 +87,10 @@ public interface MonitorStatusCollectorLoader {
 EnvironmentConfig is passed by monitor server itself. 
 Monitor server uses *loadCollector* during initialization.
 
-
 There are no particular requirement regarding where MonitorStatusCollectorLoader with corresponding MonitorStatusCollector (or multiple collectors) should be stored.
 environment.monitor will lookup them in classpath.
  
-### 4. Define EnvMonitor.xml 
-
+## 4. Define EnvMonitor.xml 
 environment.monitor is configured via file named EnMonitor.xml, that should be stored in root resources folder of status extension jar (i.e. *src/main/resources*).
 
 General structure of EnMonitor.xml represented below:
@@ -130,4 +124,4 @@ General structure of EnMonitor.xml represented below:
 </monitorConfig>
 ```
 
-### 5. Build Jar file.
+## 5. Build Jar file.
