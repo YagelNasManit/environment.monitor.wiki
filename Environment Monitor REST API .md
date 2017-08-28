@@ -34,8 +34,8 @@ Returns list of current active environments along with resources checked for eac
 GET `http://{hostname}/config/environments`
 
 
-## 2. Current environment status
 
+## 2. Current environment status
 
 ### Description
 
@@ -56,7 +56,7 @@ Returns list of current active environments along with resources checked for eac
 
 | Name          | Type          | Obligation   | Details       |
 | ------------- | ------------- |------------- | ------------- |
-|environmentName|String|optional|environmentName as defined in EnvMonitor.xml|
+|environmentName| String        | optional     | environmentName as defined in EnvMonitor.xml|
 
 
 ### Example
@@ -64,8 +64,8 @@ GET `http://{hostname}/environment/status/current`
 GET `http://{hostname}/environment/status/current/{environmentName}`
 
 
-## 3. Aggregated environment status
 
+## 3. Aggregated environment status
 
 ### Description
 
@@ -93,6 +93,7 @@ Resulting list of environment checks summarized by resource and status.
 
 ### Example
 GET `http://{hostname}/environment/status/aggregated/dev?startDate=2017-08-26T21:00:00.000Z&endDate=2017-08-27T19:56:03.834Z`
+
 
 
 ## 4. Resource status over time
