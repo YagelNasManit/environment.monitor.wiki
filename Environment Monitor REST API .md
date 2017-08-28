@@ -9,18 +9,18 @@
 
 ## 1. Monitor Configuration
 
-###Description
+### Description
 
 Service enables monitor users to retrieve information regarding active environment.monitor environments and resource that are checked. 
 
-###Request
+### Request
 
 Supported operations: `GET`
 
-###Headers
+### Headers
 Accept: application/json
 
-###Response
+### Response
 
 Returns list of current active environments along with resources checked for each particular environment.
 
@@ -32,6 +32,42 @@ Returns list of current active environments along with resources checked for eac
 
 ### Example
 GET `http://{hostname}/config/environments`
+
+
+
+
+### 2. Current environment status
+
+
+### Description
+
+Service returns results of latest environment checks for all active environments or single environment passed as path variable. 
+
+### Request
+
+Supported operations: `GET`
+
+### Headers
+Accept: application/json
+
+### Response
+
+Returns list of current active environments along with resources checked for each particular environment.
+
+### Available parameters
+
+| Name  | Type | Obligation | Details |
+| ------------- | ------------- |------------- | ------------- |
+|environmentName|String|optional|environmentName as defined in EnvMonitor.xml|
+
+
+### Example
+GET `http://{hostname}/environment/status/current`
+GET `http://{hostname}/environment/status/current/{environmentName}`
+
+
+## 3. Aggregated environment status
+
 
 
 
