@@ -1,11 +1,40 @@
 # Environment monitor REST API
 
+1. Monitor Configuration
+2. Current environment status
+3. Aggregated environment status
+4. Resource status over time
 
-### monitor configuration
 
-| Endpoint  | Query params | Description | Example |
+
+## 1. Monitor Configuration
+
+**Description**
+
+Service enables monitor users to retrieve information regarding active environment.monitor environments and resource that are checked. 
+
+**Request**
+
+Supported operations: GET
+
+**Headers**
+Accept:application/json
+
+**Response**
+
+Returns list of current active environments along with resources checked for each particular environment.
+
+### Available parameters
+
+| Name  | Type | Obligation | Details |
 | ------------- | ------------- |------------- | ------------- |
-| GET `/config/environments`  | | Returns current active environments configuration  | http://{hostname}/config/environments |
+
+
+### Example
+GET `http://{hostname}/config/environments`
+
+
+
 
 
 ### environment status
