@@ -9,18 +9,18 @@
 
 ## 1. Monitor Configuration
 
-**Description**
+###Description
 
 Service enables monitor users to retrieve information regarding active environment.monitor environments and resource that are checked. 
 
-**Request**
+###Request
 
-Supported operations: GET
+Supported operations: `GET`
 
-**Headers**
-Accept:application/json
+###Headers
+Accept: application/json
 
-**Response**
+###Response
 
 Returns list of current active environments along with resources checked for each particular environment.
 
