@@ -16,6 +16,7 @@ Service enables monitor users to retrieve information regarding active environme
 ### Request
 
 URI: ```/config/environments```
+
 Supported operations: ```GET```
 
 ### Headers
@@ -45,6 +46,7 @@ Service returns results of latest environment checks for all active environments
 ### Request
 
 URI: ```/environment/status/current```
+
 Supported operations: ```GET```
 
 ### Headers
@@ -63,6 +65,7 @@ Returns list of current active environments along with resources checked for eac
 
 ### Example
 GET ```http://{hostname}/environment/status/current```
+
 GET ```http://{hostname}/environment/status/current/{environmentName}```
 
 
@@ -76,6 +79,7 @@ Service returns results of environment checks summarized by resource and status.
 ### Request
 
 URI: ```/environment/status/aggregated```
+
 Supported operations: ```GET```
 
 ### Headers
