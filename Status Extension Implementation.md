@@ -1,5 +1,3 @@
-# Implementation of environment monitor status extension
-
 ## Before we begin
 
 Existing environment tracking tools provide various approaches for definition of resources to be evaluated and evaluation process itself starting from web interfaces finishing with tool specific DSL.   
