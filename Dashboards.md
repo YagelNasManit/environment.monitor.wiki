@@ -2,17 +2,18 @@
 
 | Mobile  | Tablet | Desktop            |
 | ------------- | ------------- |-------------|
-| ![CURRENT STATUS DASHBOARD](imgages/2.0.0/phone/current_env_status_dashboard.png) | ![CURRENT STATUS DASHBOARD](imgages/2.0.0/tablet/current_env_status_dashboard.png)  |![CURRENT STATUS DASHBOARD](imgages/2.0.0/current_env_status_dashboard.png)|
+| ![CURRENT STATUS DASHBOARD](images/2.0.0/phone/current_env_status_dashboard.png) | ![CURRENT STATUS DASHBOARD](images/2.0.0/tablet/current_env_status_dashboard.png)  |![CURRENT STATUS DASHBOARD](images/2.0.0/current_env_status_dashboard.png)|
 
 
-[[/images/current_env_status_dashboard.png|CURRENT STATUS DASHBOARD]]
+## Last24Hours Dashboard
 
-2) Last24Hours Dashboard
+| Mobile  | Tablet | Desktop            |
+| ------------- | ------------- |-------------|
+| ![CURRENT STATUS DASHBOARD](images/2.0.0/phone/env_daily_status_dashboard.png) | ![CURRENT STATUS DASHBOARD](images/2.0.0/tablet/env_daily_status_dashboard.png)  |![CURRENT STATUS DASHBOARD](images/2.0.0/env_daily_status_dashboard.png)|
 
-[[/images/env_daily_status_dashboard.png|LAST 24H STATUS DASHBOARD]]
 
-2) Resource Details Dashboard with possibility to review logs for particular time frame
+## Resource Details Dashboard with possibility to review logs for particular time frame
 
-[[/images/resource_details_dashboard.png|LAST 24H STATUS DASHBOARD]]
-
-[[/images/resource_details_dashboard_logs.png|LAST 24H STATUS DASHBOARD]]
+| Mobile  | Tablet | Desktop            |
+| ------------- | ------------- |-------------|
+| ![CURRENT STATUS DASHBOARD](images/2.0.0/phone/resource_details_dashboard.png) | ![CURRENT STATUS DASHBOARD](images/2.0.0/tablet/resource_details_dashboard.png)  |![CURRENT STATUS DASHBOARD](images/2.0.0/resource_details_dashboard.png)|
