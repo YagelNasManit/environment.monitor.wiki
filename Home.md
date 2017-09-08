@@ -14,7 +14,7 @@
 In modern world where complexity of systems becomes higher and higher engineers often face situations when some environmental components for some reasons goes down.
 This reasons varies from situation to situation: unexpected thirdparty deployments, intermediate systems contract changes, human factor etc.  
 
-What if we could track environments over time, detect, and report such situations immediately? 
+**What if we could track environments over time, detect, and report such situations immediately?**  
 
 Environment is an open source Java tool that provides such opportunity and isn`t limited with types  or count of resources and environments that are tracked,
 and provides extensive configuration possibilities.  
