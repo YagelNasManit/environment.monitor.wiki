@@ -19,7 +19,7 @@ What if we could track environments over time, detect, and report such situation
 Environment is an open source Java tool that provides such opportunity and isn`t limited with types  or count of resources and environments that are tracked,
 and provides extensive configuration possibilities.  
 
-#What does it do?
+# What does it do?
 
 1. Continuously track environments and resources.
 2. Persists environment availability data over time. 
@@ -27,7 +27,7 @@ and provides extensive configuration possibilities.
 4. Exposes REST API to extract availability data for further post processing.
 
 
-#How it is done?
+# How it is done?
 
 Environment monitor uses externalised configuration that is passed in form of Jar file (it environment monitor terminology this jar is called status check extension). 
 It enables doing checks of any kind of components, like web services, html pages, data bases, any kind of business logic actions, and any others. 
@@ -36,7 +36,7 @@ Basically any check that can be implemented with Java can be done.
 Every environment configured in status check extension receives it`s own "checks thread" that performs components verifications with defined delay. 
 
 
-#How the solution looks like?
+# How the solution looks like?
 
 [[/images/monitor_structure_highlevel.png|]]
 
