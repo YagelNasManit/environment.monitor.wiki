@@ -18,4 +18,4 @@ java -Dplugin.jar.location="{path_to_plugin_jar}/{plugin_jar_name}.jar"
 
 
 
-### 6. Go to localhost:8080. Environment monitor is up and running.
+#### 6. Go to localhost:8080. Environment monitor is up and running.
