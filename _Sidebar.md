@@ -1,9 +1,9 @@
 ### General Info
 [Overview](https://github.com/YagelNasManit/environment.monitor/wiki)
 
-[Dashboards](https://github.com/YagelNasManit/environment.monitor/wiki/Dashboards)
+[UI](https://github.com/YagelNasManit/environment.monitor/wiki/Dashboards)
 
-[API](https://github.com/YagelNasManit/environment.monitor/wiki/Environment-Monitor-REST-API-)
+[REST API](https://github.com/YagelNasManit/environment.monitor/wiki/Environment-Monitor-REST-API-)
 
 [Running Demo](https://github.com/YagelNasManit/environment.monitor/wiki/Run-Test-Example)
 
