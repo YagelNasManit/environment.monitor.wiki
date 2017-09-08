@@ -2,7 +2,7 @@
 
 | Mobile        | Tablet        | Desktop     |
 | ------------- | ------------- |-------------|
-| ![images/2.0.0/phone/current_env_status_dashboard.png](../images/2.0.0/phone/current_env_status_dashboard.png) | ![CURRENT STATUS DASHBOARD](../images/2.0.0/tablet/current_env_status_dashboard.png)  |![CURRENT STATUS DASHBOARD](../images/2.0.0/current_env_status_dashboard.png)|
+| ![images/2.0.0/phone/current_env_status_dashboard.png](./../images/2.0.0/phone/current_env_status_dashboard.png) | ![CURRENT STATUS DASHBOARD](../images/2.0.0/tablet/current_env_status_dashboard.png)  |![CURRENT STATUS DASHBOARD](../images/2.0.0/current_env_status_dashboard.png)|
 
 
 ## Last24Hours Dashboard
