@@ -66,7 +66,7 @@ Storage that Monitor WAR uses for persistence of resource checks results over ti
 
 
 
-#Where to proceed further?
+# Where to proceed further?
 * [Run environment monitor DEMO](https://github.com/YagelNasManit/environment.monitor/wiki/Run-Test-Example)
 * [Environment monitor setup guide](https://github.com/YagelNasManit/environment.monitor/wiki/Start-Working-With-Environment-Monitor)
 * [Status Extension Implementation](https://github.com/YagelNasManit/environment.monitor/wiki/Status-Extension-Implementation)
