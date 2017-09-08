@@ -24,7 +24,8 @@ mvn clean package
 ```
 #### Run from command line:
 ```bash
-java -Dplugin.jar.location=environment.monitor.test.extension/target/environment.monitor.test.extension-x.x.x.jar -jar environment.monitor.server/target/environment.monitor.server-x.x.x.jar
+java -Dplugin.jar.location=environment.monitor.test.extension/target/environment.monitor.test.extension-x.x.x.jar \
+ -jar environment.monitor.server/target/environment.monitor.server-x.x.x.jar
 ```
 
 #### Run from IDE: 
@@ -66,5 +67,6 @@ mvn clean package -P embed-amgular
 ```
 #### Running environment monitor server with embedded ui
 ```bash
-java -Dplugin.jar.location=environment.monitor.test.extension/target/environment.monitor.test.extension-x.x.x.jar -jar environment.monitor.server/target/environment.monitor.server-x.x.x.jar
+java -Dplugin.jar.location=environment.monitor.test.extension/target/environment.monitor.test.extension-x.x.x.jar \
+-jar environment.monitor.server/target/environment.monitor.server-x.x.x.jar
 ```
