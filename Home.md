@@ -49,7 +49,7 @@ Environment Monitor Server is the "heart" of environment monitor. It provides ex
 * Contiguous environment state tracking
 * Resource availability persistence and aggregation over time
 * Responsive [WEB UI](https://github.com/YagelNasManit/environment.monitor/wiki/Dashboards)  
-* [RESTful WEB Services](https://github.com/YagelNasManit/environment.monitor/wiki/Environment-Monitor-REST-API) for representation and tracking of environment health over time.  
+* [RESTful WEB Services](https://github.com/YagelNasManit/environment.monitor/wiki/Environment-Monitor-REST-API-) for representation and tracking of environment health over time.  
 
 Environment Monitor Server relies on Status Check Extension, where logic responsible for definition of resources & status checks should be defined.
 
