@@ -27,7 +27,7 @@ mvn clean package
 java -Dplugin.jar.location=environment.monitor.test.extension/target/environment.monitor.test.extension-x.x.x.jar -jar environment.monitor.server/target/environment.monitor.server-x.x.x.jar
 ```
 
-Run from IDE: 
+#### Run from IDE: 
 run org.yagel.monitor.api.Application, passing  plugin.jar.location system parameter
 
 
