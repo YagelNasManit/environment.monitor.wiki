@@ -59,10 +59,14 @@ Environment Monitor Server relies on Status Check Extension, where logic respons
 Status check Extension can be considered as a "plugin" that each monitor consumer should implement in order to provide environment monitor with resources & logic for evaluation of their state.
 Status check plugin enables monitor to be customizable for any project needs including resource types, count, etc.
   
-Implementation of status check extension for environment monitor: [Status Extension Implementation](https://github.com/YagelNasManit/environment.monitor/wiki/Status-Extension-Implementation)  
+  
   
 ### Database 
 Storage that Monitor WAR uses for persistence of resource checks results over time. 
 
 
 
+#Where to proceed further?
+* [Run environment monitor DEMO](https://github.com/YagelNasManit/environment.monitor/wiki/Run-Test-Example)
+* [Environment monitor setup guide](https://github.com/YagelNasManit/environment.monitor/wiki/Start-Working-With-Environment-Monitor)
+* [Status Extension Implementation](https://github.com/YagelNasManit/environment.monitor/wiki/Status-Extension-Implementation)
