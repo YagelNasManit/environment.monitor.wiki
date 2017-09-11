@@ -31,6 +31,7 @@ java -Dplugin.jar.location=environment.monitor.test.extension/target/environment
 #### Run from IDE: 
 run org.yagel.monitor.api.Application, passing  plugin.jar.location system parameter
 
+After successful build  environment.monitor server will be available at: localhost:8080
 
 ## Building and running environment monitor ui separatelly:
 
@@ -57,7 +58,7 @@ npm build
 cd environment.monitor.ui
 npm start
 ```
-
+After successful build  environment.monitor UI will be available at: localhost:4200
 
 ## Building  and running environment monitor server with embedded ui:
 
@@ -70,3 +71,5 @@ mvn clean package -P embed-amgular
 java -Dplugin.jar.location=environment.monitor.test.extension/target/environment.monitor.test.extension-x.x.x.jar \
 -jar environment.monitor.server/target/environment.monitor.server-x.x.x.jar
 ```
+
+After successful build  environment.monitor UI & Server will be available at: localhost:8080
