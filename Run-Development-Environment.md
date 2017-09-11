@@ -36,7 +36,7 @@ run org.yagel.monitor.api.Application, passing  plugin.jar.location system param
 
 ## Building and running environment monitor ui separatelly:
 
-By default  environment.monitor UI is deployed to: http://localhost:8080: localhost:4200
+By default  environment.monitor UI is deployed to: http://localhost:4200
 
 #### Building from command line with angular cli:
 ```bash
