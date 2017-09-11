@@ -18,6 +18,8 @@
 
 ## Building and running environment monitor server:
 
+By default  environment.monitor server is deployed to: http://localhost:8080
+
 #### Build from commandline
 ```bash
 mvn clean package
@@ -31,9 +33,10 @@ java -Dplugin.jar.location=environment.monitor.test.extension/target/environment
 #### Run from IDE: 
 run org.yagel.monitor.api.Application, passing  plugin.jar.location system parameter
 
-After successful build  environment.monitor server will be available at: localhost:8080
 
 ## Building and running environment monitor ui separatelly:
+
+By default  environment.monitor UI is deployed to: http://localhost:8080: localhost:4200
 
 #### Building from command line with angular cli:
 ```bash
@@ -58,9 +61,10 @@ npm build
 cd environment.monitor.ui
 npm start
 ```
-After successful build  environment.monitor UI will be available at: localhost:4200
 
 ## Building  and running environment monitor server with embedded ui:
+
+By default  environment.monitor Server with embedded UI is deployed to: http://localhost:8080
 
 #### Building environment monitor server with embedded ui
 ```bash
@@ -71,5 +75,3 @@ mvn clean package -P embed-amgular
 java -Dplugin.jar.location=environment.monitor.test.extension/target/environment.monitor.test.extension-x.x.x.jar \
 -jar environment.monitor.server/target/environment.monitor.server-x.x.x.jar
 ```
-
-After successful build  environment.monitor UI & Server will be available at: localhost:8080
