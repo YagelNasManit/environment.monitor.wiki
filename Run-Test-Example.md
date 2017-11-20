@@ -1,8 +1,8 @@
 ## Running Environment Monitor Test
 
 #### 1. Download & install MongoDB
-#### 2. Download last version of Environment monitor  [Link](https://github.com/YagelNasManit/environment.monitor/raw/mvn-repo/org/yagel/environment.monitor.server/2.0.0/environment.monitor.server-2.0.0.jar)
-#### 3. Download test monitor collector plugin [Link](https://github.com/YagelNasManit/environment.monitor/blob/mvn-repo/org/yagel/environment.monitor.test.extension/2.0.0/environment.monitor.test.extension-2.0.0.jar?raw=true)
+#### 2. Download last version of Environment monitor  [Link](https://github.com/YagelNasManit/environment.monitor/raw/mvn-repo/org/yagel/environment.monitor.server/2.0.2/environment.monitor.server-2.0.2.jar)
+#### 3. Download test monitor collector plugin [Link](https://github.com/YagelNasManit/environment.monitor/raw/mvn-repo/org/yagel/environment.monitor.test.extension/2.0.2/environment.monitor.test.extension-2.0.2.jar)
 
 #### 4. Start mongodb before running monitor application
 
